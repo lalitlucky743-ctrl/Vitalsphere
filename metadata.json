@@ -1,0 +1,6 @@
+{
+  "name": "VitalSphere 3D — Medora Healthcare SaaS",
+  "description": "Multi-tenant 3D healthcare clinic management SaaS platform for patient records, vitals, appointments, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

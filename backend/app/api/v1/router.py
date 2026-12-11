@@ -1,0 +1,26 @@
+from __future__ import annotations
+
+from fastapi import APIRouter
+
+from app.api.v1.endpoints import (
+    analytics,
+    appointments,
+    audit_logs,
+    auth,
+    health,
+    patients,
+    records,
+    users,
+    vitals,
+)
+
+api_router = APIRouter()
+api_router.include_router(health.router)
+api_router.include_router(auth.router)
+api_router.include_router(patients.router)
+api_router.include_router(vitals.router)
+api_router.include_router(records.router)
+api_router.include_router(appointments.router)
+api_router.include_router(analytics.router)
+api_router.include_router(audit_logs.router)
+api_router.include_router(users.router)
